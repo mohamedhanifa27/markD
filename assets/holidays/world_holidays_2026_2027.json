@@ -1,0 +1,1836 @@
+{
+  "regions": {
+    "CENTRAL-IN": {
+      "name": "Central / All-India Gazetted",
+      "holidays": [
+        {
+          "date": "2026-01-26",
+          "title": "Republic Day"
+        },
+        {
+          "date": "2026-03-04",
+          "title": "Holi"
+        },
+        {
+          "date": "2026-03-21",
+          "title": "Id-ul-Fitr (Ramzan)"
+        },
+        {
+          "date": "2026-03-26",
+          "title": "Ram Navami"
+        },
+        {
+          "date": "2026-03-31",
+          "title": "Mahavir Jayanti"
+        },
+        {
+          "date": "2026-04-03",
+          "title": "Good Friday"
+        },
+        {
+          "date": "2026-05-01",
+          "title": "Buddha Purnima"
+        },
+        {
+          "date": "2026-05-27",
+          "title": "Id-ul-Zuha (Bakrid)"
+        },
+        {
+          "date": "2026-06-26",
+          "title": "Muharram"
+        },
+        {
+          "date": "2026-08-15",
+          "title": "Independence Day"
+        },
+        {
+          "date": "2026-08-26",
+          "title": "Milad-un-Nabi"
+        },
+        {
+          "date": "2026-09-04",
+          "title": "Janmashtami"
+        },
+        {
+          "date": "2026-10-02",
+          "title": "Mahatma Gandhi Jayanti"
+        },
+        {
+          "date": "2026-10-20",
+          "title": "Dussehra (Vijayadashami)"
+        },
+        {
+          "date": "2026-11-08",
+          "title": "Diwali (Deepavali)"
+        },
+        {
+          "date": "2026-11-24",
+          "title": "Guru Nanak Jayanti"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "Christmas Day"
+        },
+        {
+          "date": "2027-01-26",
+          "title": "Republic Day"
+        },
+        {
+          "date": "2027-03-10",
+          "title": "Id-ul-Fitr (Ramzan)"
+        },
+        {
+          "date": "2027-03-23",
+          "title": "Holi"
+        },
+        {
+          "date": "2027-03-26",
+          "title": "Good Friday"
+        },
+        {
+          "date": "2027-04-15",
+          "title": "Ram Navami"
+        },
+        {
+          "date": "2027-04-19",
+          "title": "Mahavir Jayanti"
+        },
+        {
+          "date": "2027-05-17",
+          "title": "Id-ul-Zuha (Bakrid)"
+        },
+        {
+          "date": "2027-05-20",
+          "title": "Buddha Purnima"
+        },
+        {
+          "date": "2027-06-16",
+          "title": "Muharram"
+        },
+        {
+          "date": "2027-08-15",
+          "title": "Independence Day & Milad-un-Nabi"
+        },
+        {
+          "date": "2027-08-25",
+          "title": "Janmashtami"
+        },
+        {
+          "date": "2027-10-02",
+          "title": "Mahatma Gandhi Jayanti"
+        },
+        {
+          "date": "2027-10-09",
+          "title": "Dussehra (Vijayadashami)"
+        },
+        {
+          "date": "2027-10-29",
+          "title": "Diwali (Deepavali)"
+        },
+        {
+          "date": "2027-11-14",
+          "title": "Guru Nanak Jayanti"
+        },
+        {
+          "date": "2027-12-25",
+          "title": "Christmas Day"
+        }
+      ]
+    },
+    "TN-IN": {
+      "name": "Tamil Nadu",
+      "holidays": [
+        {
+          "date": "2026-01-01",
+          "title": "New Year's Day"
+        },
+        {
+          "date": "2026-01-15",
+          "title": "Pongal"
+        },
+        {
+          "date": "2026-01-16",
+          "title": "Thiruvalluvar Day"
+        },
+        {
+          "date": "2026-01-17",
+          "title": "Uzhavar Thirunal"
+        },
+        {
+          "date": "2026-01-26",
+          "title": "Republic Day"
+        },
+        {
+          "date": "2026-02-01",
+          "title": "Thaipusam"
+        },
+        {
+          "date": "2026-03-19",
+          "title": "Telugu New Year's Day (Ugadi)"
+        },
+        {
+          "date": "2026-03-21",
+          "title": "Ramzan (Id-ul-Fitr)"
+        },
+        {
+          "date": "2026-03-31",
+          "title": "Mahavir Jayanti"
+        },
+        {
+          "date": "2026-04-03",
+          "title": "Good Friday"
+        },
+        {
+          "date": "2026-04-14",
+          "title": "Tamil New Year & Dr. Ambedkar Jayanti"
+        },
+        {
+          "date": "2026-05-01",
+          "title": "May Day (Labour Day)"
+        },
+        {
+          "date": "2026-05-28",
+          "title": "Bakrid (Eid-ul-Adha)"
+        },
+        {
+          "date": "2026-06-26",
+          "title": "Muharram"
+        },
+        {
+          "date": "2026-08-15",
+          "title": "Independence Day"
+        },
+        {
+          "date": "2026-08-26",
+          "title": "Milad-un-Nabi"
+        },
+        {
+          "date": "2026-09-04",
+          "title": "Krishna Jayanthi"
+        },
+        {
+          "date": "2026-09-14",
+          "title": "Vinayagar Chathurthi"
+        },
+        {
+          "date": "2026-10-02",
+          "title": "Gandhi Jayanti"
+        },
+        {
+          "date": "2026-10-19",
+          "title": "Ayudha Pooja"
+        },
+        {
+          "date": "2026-10-20",
+          "title": "Vijaya Dasami"
+        },
+        {
+          "date": "2026-11-08",
+          "title": "Deepavali"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "Christmas Day"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "New Year's Day"
+        },
+        {
+          "date": "2027-01-15",
+          "title": "Pongal"
+        },
+        {
+          "date": "2027-01-16",
+          "title": "Thiruvalluvar Day"
+        },
+        {
+          "date": "2027-01-17",
+          "title": "Uzhavar Thirunal"
+        },
+        {
+          "date": "2027-01-22",
+          "title": "Thaipusam"
+        },
+        {
+          "date": "2027-01-26",
+          "title": "Republic Day"
+        },
+        {
+          "date": "2027-03-10",
+          "title": "Ramzan (Id-ul-Fitr)"
+        },
+        {
+          "date": "2027-03-26",
+          "title": "Good Friday"
+        },
+        {
+          "date": "2027-04-07",
+          "title": "Telugu New Year's Day (Ugadi)"
+        },
+        {
+          "date": "2027-04-14",
+          "title": "Tamil New Year & Dr. Ambedkar Jayanti"
+        },
+        {
+          "date": "2027-04-19",
+          "title": "Mahavir Jayanti"
+        },
+        {
+          "date": "2027-05-01",
+          "title": "May Day (Labour Day)"
+        },
+        {
+          "date": "2027-05-17",
+          "title": "Bakrid (Eid-ul-Adha)"
+        },
+        {
+          "date": "2027-06-16",
+          "title": "Muharram"
+        },
+        {
+          "date": "2027-08-15",
+          "title": "Independence Day & Milad-un-Nabi"
+        },
+        {
+          "date": "2027-08-25",
+          "title": "Krishna Jayanthi"
+        },
+        {
+          "date": "2027-09-04",
+          "title": "Vinayagar Chathurthi"
+        },
+        {
+          "date": "2027-10-02",
+          "title": "Gandhi Jayanti"
+        },
+        {
+          "date": "2027-10-08",
+          "title": "Ayudha Pooja"
+        },
+        {
+          "date": "2027-10-09",
+          "title": "Vijaya Dasami"
+        },
+        {
+          "date": "2027-10-28",
+          "title": "Deepavali"
+        },
+        {
+          "date": "2027-12-25",
+          "title": "Christmas Day"
+        }
+      ]
+    },
+    "KA-IN": {
+      "name": "Karnataka",
+      "holidays": [
+        {
+          "date": "2026-01-15",
+          "title": "Makara Sankranti"
+        },
+        {
+          "date": "2026-01-26",
+          "title": "Republic Day"
+        },
+        {
+          "date": "2026-02-15",
+          "title": "Mahashivaratri"
+        },
+        {
+          "date": "2026-03-19",
+          "title": "Ugadi Festival"
+        },
+        {
+          "date": "2026-03-21",
+          "title": "Khutub-e-Ramzan"
+        },
+        {
+          "date": "2026-03-31",
+          "title": "Mahaveera Jayanti"
+        },
+        {
+          "date": "2026-04-03",
+          "title": "Good Friday"
+        },
+        {
+          "date": "2026-04-14",
+          "title": "Dr. B.R. Ambedkar Jayanti"
+        },
+        {
+          "date": "2026-04-20",
+          "title": "Basava Jayanti / Akshaya Tritiya"
+        },
+        {
+          "date": "2026-05-01",
+          "title": "May Day"
+        },
+        {
+          "date": "2026-05-27",
+          "title": "Bakrid"
+        },
+        {
+          "date": "2026-06-26",
+          "title": "Last Day of Moharram"
+        },
+        {
+          "date": "2026-08-15",
+          "title": "Independence Day"
+        },
+        {
+          "date": "2026-08-26",
+          "title": "Eid-Milad"
+        },
+        {
+          "date": "2026-09-14",
+          "title": "Varasiddhi Vinayaka Vrata"
+        },
+        {
+          "date": "2026-10-02",
+          "title": "Gandhi Jayanti"
+        },
+        {
+          "date": "2026-10-10",
+          "title": "Mahalaya Amavasya"
+        },
+        {
+          "date": "2026-10-20",
+          "title": "Mahanavami / Ayudha Pooja"
+        },
+        {
+          "date": "2026-10-21",
+          "title": "Vijayadashami"
+        },
+        {
+          "date": "2026-10-26",
+          "title": "Maharishi Valmiki Jayanti"
+        },
+        {
+          "date": "2026-11-01",
+          "title": "Kannada Rajyotsava"
+        },
+        {
+          "date": "2026-11-08",
+          "title": "Naraka Chaturdashi"
+        },
+        {
+          "date": "2026-11-10",
+          "title": "Balipadyami / Deepavali"
+        },
+        {
+          "date": "2026-11-27",
+          "title": "Kanakadasa Jayanti"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "Christmas Day"
+        },
+        {
+          "date": "2027-01-15",
+          "title": "Makara Sankranti"
+        },
+        {
+          "date": "2027-01-26",
+          "title": "Republic Day"
+        },
+        {
+          "date": "2027-03-06",
+          "title": "Mahashivaratri"
+        },
+        {
+          "date": "2027-03-10",
+          "title": "Khutub-e-Ramzan"
+        },
+        {
+          "date": "2027-03-26",
+          "title": "Good Friday"
+        },
+        {
+          "date": "2027-04-07",
+          "title": "Ugadi Festival"
+        },
+        {
+          "date": "2027-04-14",
+          "title": "Dr. B.R. Ambedkar Jayanti"
+        },
+        {
+          "date": "2027-04-19",
+          "title": "Mahaveera Jayanti"
+        },
+        {
+          "date": "2027-05-01",
+          "title": "May Day"
+        },
+        {
+          "date": "2027-05-09",
+          "title": "Basava Jayanti"
+        },
+        {
+          "date": "2027-05-17",
+          "title": "Bakrid"
+        },
+        {
+          "date": "2027-06-16",
+          "title": "Last Day of Moharram"
+        },
+        {
+          "date": "2027-08-15",
+          "title": "Independence Day & Eid-Milad"
+        },
+        {
+          "date": "2027-09-04",
+          "title": "Varasiddhi Vinayaka Vrata"
+        },
+        {
+          "date": "2027-10-02",
+          "title": "Gandhi Jayanti"
+        },
+        {
+          "date": "2027-10-08",
+          "title": "Mahanavami / Ayudha Pooja"
+        },
+        {
+          "date": "2027-10-09",
+          "title": "Vijayadashami"
+        },
+        {
+          "date": "2027-10-29",
+          "title": "Deepavali"
+        },
+        {
+          "date": "2027-11-01",
+          "title": "Kannada Rajyotsava"
+        },
+        {
+          "date": "2027-12-25",
+          "title": "Christmas Day"
+        }
+      ]
+    },
+    "MH-IN": {
+      "name": "Maharashtra",
+      "holidays": [
+        {
+          "date": "2026-01-26",
+          "title": "Republic Day"
+        },
+        {
+          "date": "2026-02-15",
+          "title": "Mahashivratri"
+        },
+        {
+          "date": "2026-02-19",
+          "title": "Chhatrapati Shivaji Maharaj Jayanti"
+        },
+        {
+          "date": "2026-03-03",
+          "title": "Holi (Dhulivandan)"
+        },
+        {
+          "date": "2026-03-19",
+          "title": "Gudhi Padwa"
+        },
+        {
+          "date": "2026-03-21",
+          "title": "Ramzan-Id (Id-Ul-Fitr)"
+        },
+        {
+          "date": "2026-03-26",
+          "title": "Ram Navami"
+        },
+        {
+          "date": "2026-03-31",
+          "title": "Mahavir Janmakalyanak"
+        },
+        {
+          "date": "2026-04-03",
+          "title": "Good Friday"
+        },
+        {
+          "date": "2026-04-14",
+          "title": "Dr. Babasaheb Ambedkar Jayanti"
+        },
+        {
+          "date": "2026-05-01",
+          "title": "Maharashtra Din & Buddha Purnima"
+        },
+        {
+          "date": "2026-05-28",
+          "title": "Bakri ID (Id-Uz-Zuha)"
+        },
+        {
+          "date": "2026-06-26",
+          "title": "Muharram"
+        },
+        {
+          "date": "2026-08-15",
+          "title": "Independence Day & Parsi New Year"
+        },
+        {
+          "date": "2026-08-26",
+          "title": "Id-E-Milad"
+        },
+        {
+          "date": "2026-09-14",
+          "title": "Ganesh Chaturthi"
+        },
+        {
+          "date": "2026-10-02",
+          "title": "Mahatma Gandhi Jayanti"
+        },
+        {
+          "date": "2026-10-20",
+          "title": "Dasara"
+        },
+        {
+          "date": "2026-11-08",
+          "title": "Diwali (Laxmi Pujan)"
+        },
+        {
+          "date": "2026-11-10",
+          "title": "Diwali (Bali Pratipada)"
+        },
+        {
+          "date": "2026-11-24",
+          "title": "Guru Nanak Jayanti"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "Christmas"
+        },
+        {
+          "date": "2027-01-26",
+          "title": "Republic Day"
+        },
+        {
+          "date": "2027-02-19",
+          "title": "Chhatrapati Shivaji Maharaj Jayanti"
+        },
+        {
+          "date": "2027-03-06",
+          "title": "Mahashivratri"
+        },
+        {
+          "date": "2027-03-10",
+          "title": "Ramzan-Id (Id-Ul-Fitr)"
+        },
+        {
+          "date": "2027-03-23",
+          "title": "Holi (Dhulivandan)"
+        },
+        {
+          "date": "2027-03-26",
+          "title": "Good Friday"
+        },
+        {
+          "date": "2027-04-07",
+          "title": "Gudhi Padwa"
+        },
+        {
+          "date": "2027-04-14",
+          "title": "Dr. Babasaheb Ambedkar Jayanti"
+        },
+        {
+          "date": "2027-04-15",
+          "title": "Ram Navami"
+        },
+        {
+          "date": "2027-04-19",
+          "title": "Mahavir Janmakalyanak"
+        },
+        {
+          "date": "2027-05-01",
+          "title": "Maharashtra Din"
+        },
+        {
+          "date": "2027-05-17",
+          "title": "Bakri ID (Id-Uz-Zuha)"
+        },
+        {
+          "date": "2027-05-20",
+          "title": "Buddha Purnima"
+        },
+        {
+          "date": "2027-06-16",
+          "title": "Muharram"
+        },
+        {
+          "date": "2027-08-15",
+          "title": "Independence Day & Id-E-Milad"
+        },
+        {
+          "date": "2027-09-04",
+          "title": "Ganesh Chaturthi"
+        },
+        {
+          "date": "2027-10-02",
+          "title": "Mahatma Gandhi Jayanti"
+        },
+        {
+          "date": "2027-10-09",
+          "title": "Dasara"
+        },
+        {
+          "date": "2027-10-29",
+          "title": "Diwali (Laxmi Pujan)"
+        },
+        {
+          "date": "2027-10-30",
+          "title": "Diwali (Bali Pratipada)"
+        },
+        {
+          "date": "2027-11-14",
+          "title": "Guru Nanak Jayanti"
+        },
+        {
+          "date": "2027-12-25",
+          "title": "Christmas"
+        }
+      ]
+    },
+    "DL-IN": {
+      "name": "Delhi NCR",
+      "holidays": [
+        {
+          "date": "2026-01-26",
+          "title": "Republic Day"
+        },
+        {
+          "date": "2026-02-15",
+          "title": "Maha Shivaratri"
+        },
+        {
+          "date": "2026-03-04",
+          "title": "Holi"
+        },
+        {
+          "date": "2026-03-21",
+          "title": "Id-ul-Fitr"
+        },
+        {
+          "date": "2026-03-26",
+          "title": "Ram Navami"
+        },
+        {
+          "date": "2026-03-31",
+          "title": "Mahavir Jayanti"
+        },
+        {
+          "date": "2026-04-03",
+          "title": "Good Friday"
+        },
+        {
+          "date": "2026-04-14",
+          "title": "Dr. B.R. Ambedkar Jayanti"
+        },
+        {
+          "date": "2026-05-01",
+          "title": "Buddha Purnima"
+        },
+        {
+          "date": "2026-05-27",
+          "title": "Id-ul-Zuha (Bakrid)"
+        },
+        {
+          "date": "2026-06-26",
+          "title": "Muharram"
+        },
+        {
+          "date": "2026-08-15",
+          "title": "Independence Day"
+        },
+        {
+          "date": "2026-08-26",
+          "title": "Milad-un-Nabi"
+        },
+        {
+          "date": "2026-08-28",
+          "title": "Raksha Bandhan"
+        },
+        {
+          "date": "2026-09-04",
+          "title": "Janmashtami"
+        },
+        {
+          "date": "2026-10-02",
+          "title": "Mahatma Gandhi Jayanti"
+        },
+        {
+          "date": "2026-10-20",
+          "title": "Dussehra"
+        },
+        {
+          "date": "2026-10-26",
+          "title": "Maharishi Valmiki Jayanti"
+        },
+        {
+          "date": "2026-11-08",
+          "title": "Diwali (Deepavali)"
+        },
+        {
+          "date": "2026-11-24",
+          "title": "Guru Nanak Jayanti"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "Christmas Day"
+        },
+        {
+          "date": "2027-01-26",
+          "title": "Republic Day"
+        },
+        {
+          "date": "2027-03-06",
+          "title": "Maha Shivaratri"
+        },
+        {
+          "date": "2027-03-10",
+          "title": "Id-ul-Fitr"
+        },
+        {
+          "date": "2027-03-23",
+          "title": "Holi"
+        },
+        {
+          "date": "2027-03-26",
+          "title": "Good Friday"
+        },
+        {
+          "date": "2027-04-14",
+          "title": "Dr. B.R. Ambedkar Jayanti"
+        },
+        {
+          "date": "2027-04-15",
+          "title": "Ram Navami"
+        },
+        {
+          "date": "2027-04-19",
+          "title": "Mahavir Jayanti"
+        },
+        {
+          "date": "2027-05-17",
+          "title": "Id-ul-Zuha (Bakrid)"
+        },
+        {
+          "date": "2027-05-20",
+          "title": "Buddha Purnima"
+        },
+        {
+          "date": "2027-06-16",
+          "title": "Muharram"
+        },
+        {
+          "date": "2027-08-15",
+          "title": "Independence Day & Milad-un-Nabi"
+        },
+        {
+          "date": "2027-08-17",
+          "title": "Raksha Bandhan"
+        },
+        {
+          "date": "2027-08-25",
+          "title": "Janmashtami"
+        },
+        {
+          "date": "2027-10-02",
+          "title": "Mahatma Gandhi Jayanti"
+        },
+        {
+          "date": "2027-10-09",
+          "title": "Dussehra"
+        },
+        {
+          "date": "2027-10-15",
+          "title": "Maharishi Valmiki Jayanti"
+        },
+        {
+          "date": "2027-10-29",
+          "title": "Diwali (Deepavali)"
+        },
+        {
+          "date": "2027-11-14",
+          "title": "Guru Nanak Jayanti"
+        },
+        {
+          "date": "2027-12-25",
+          "title": "Christmas Day"
+        }
+      ]
+    },
+    "US": {
+      "name": "United States (Federal)",
+      "holidays": [
+        {
+          "date": "2026-01-01",
+          "title": "New Year Day"
+        },
+        {
+          "date": "2026-01-19",
+          "title": "Martin Luther King Jr. Day"
+        },
+        {
+          "date": "2026-02-16",
+          "title": "Presidents Day"
+        },
+        {
+          "date": "2026-05-25",
+          "title": "Memorial Day"
+        },
+        {
+          "date": "2026-06-19",
+          "title": "Juneteenth National Independence Day"
+        },
+        {
+          "date": "2026-07-03",
+          "title": "Independence Day (Observed)"
+        },
+        {
+          "date": "2026-07-04",
+          "title": "Independence Day"
+        },
+        {
+          "date": "2026-09-07",
+          "title": "Labor Day"
+        },
+        {
+          "date": "2026-10-12",
+          "title": "Columbus Day"
+        },
+        {
+          "date": "2026-11-11",
+          "title": "Veterans Day"
+        },
+        {
+          "date": "2026-11-26",
+          "title": "Thanksgiving Day"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "Christmas Day"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "New Year Day"
+        },
+        {
+          "date": "2027-01-18",
+          "title": "Martin Luther King Jr. Day"
+        },
+        {
+          "date": "2027-02-15",
+          "title": "Presidents Day"
+        },
+        {
+          "date": "2027-05-31",
+          "title": "Memorial Day"
+        },
+        {
+          "date": "2027-06-18",
+          "title": "Juneteenth (Observed)"
+        },
+        {
+          "date": "2027-07-05",
+          "title": "Independence Day (Observed)"
+        },
+        {
+          "date": "2027-09-06",
+          "title": "Labor Day"
+        },
+        {
+          "date": "2027-10-11",
+          "title": "Columbus Day"
+        },
+        {
+          "date": "2027-11-11",
+          "title": "Veterans Day"
+        },
+        {
+          "date": "2027-11-25",
+          "title": "Thanksgiving Day"
+        },
+        {
+          "date": "2027-12-24",
+          "title": "Christmas Day (Observed)"
+        }
+      ]
+    },
+    "GB": {
+      "name": "United Kingdom",
+      "holidays": [
+        {
+          "date": "2026-01-01",
+          "title": "New Year Day"
+        },
+        {
+          "date": "2026-04-03",
+          "title": "Good Friday"
+        },
+        {
+          "date": "2026-04-06",
+          "title": "Easter Monday"
+        },
+        {
+          "date": "2026-05-04",
+          "title": "Early May Bank Holiday"
+        },
+        {
+          "date": "2026-05-25",
+          "title": "Spring Bank Holiday"
+        },
+        {
+          "date": "2026-08-31",
+          "title": "Summer Bank Holiday"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "Christmas Day"
+        },
+        {
+          "date": "2026-12-28",
+          "title": "Boxing Day (Substitute)"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "New Year Day"
+        },
+        {
+          "date": "2027-03-26",
+          "title": "Good Friday"
+        },
+        {
+          "date": "2027-03-29",
+          "title": "Easter Monday"
+        },
+        {
+          "date": "2027-05-03",
+          "title": "Early May Bank Holiday"
+        },
+        {
+          "date": "2027-05-31",
+          "title": "Spring Bank Holiday"
+        },
+        {
+          "date": "2027-08-30",
+          "title": "Summer Bank Holiday"
+        },
+        {
+          "date": "2027-12-27",
+          "title": "Christmas Day (Substitute)"
+        },
+        {
+          "date": "2027-12-28",
+          "title": "Boxing Day (Substitute)"
+        }
+      ]
+    },
+    "CA": {
+      "name": "Canada (National)",
+      "holidays": [
+        {
+          "date": "2026-01-01",
+          "title": "New Year Day"
+        },
+        {
+          "date": "2026-04-03",
+          "title": "Good Friday"
+        },
+        {
+          "date": "2026-05-18",
+          "title": "Victoria Day"
+        },
+        {
+          "date": "2026-07-01",
+          "title": "Canada Day"
+        },
+        {
+          "date": "2026-09-07",
+          "title": "Labour Day"
+        },
+        {
+          "date": "2026-09-30",
+          "title": "Truth and Reconciliation Day"
+        },
+        {
+          "date": "2026-10-12",
+          "title": "Thanksgiving"
+        },
+        {
+          "date": "2026-11-11",
+          "title": "Remembrance Day"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "Christmas Day"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "New Year Day"
+        },
+        {
+          "date": "2027-03-26",
+          "title": "Good Friday"
+        },
+        {
+          "date": "2027-05-24",
+          "title": "Victoria Day"
+        },
+        {
+          "date": "2027-07-01",
+          "title": "Canada Day"
+        },
+        {
+          "date": "2027-09-06",
+          "title": "Labour Day"
+        },
+        {
+          "date": "2027-09-30",
+          "title": "Truth and Reconciliation Day"
+        },
+        {
+          "date": "2027-10-11",
+          "title": "Thanksgiving"
+        },
+        {
+          "date": "2027-11-11",
+          "title": "Remembrance Day"
+        },
+        {
+          "date": "2027-12-25",
+          "title": "Christmas Day"
+        }
+      ]
+    },
+    "AU": {
+      "name": "Australia (National)",
+      "holidays": [
+        {
+          "date": "2026-01-01",
+          "title": "New Year Day"
+        },
+        {
+          "date": "2026-01-26",
+          "title": "Australia Day"
+        },
+        {
+          "date": "2026-04-03",
+          "title": "Good Friday"
+        },
+        {
+          "date": "2026-04-06",
+          "title": "Easter Monday"
+        },
+        {
+          "date": "2026-04-25",
+          "title": "Anzac Day"
+        },
+        {
+          "date": "2026-06-08",
+          "title": "King Birthday"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "Christmas Day"
+        },
+        {
+          "date": "2026-12-28",
+          "title": "Boxing Day (Substitute)"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "New Year Day"
+        },
+        {
+          "date": "2027-01-26",
+          "title": "Australia Day"
+        },
+        {
+          "date": "2027-03-26",
+          "title": "Good Friday"
+        },
+        {
+          "date": "2027-03-29",
+          "title": "Easter Monday"
+        },
+        {
+          "date": "2027-04-26",
+          "title": "Anzac Day (Observed)"
+        },
+        {
+          "date": "2027-06-14",
+          "title": "King Birthday"
+        },
+        {
+          "date": "2027-12-27",
+          "title": "Christmas Day (Observed)"
+        },
+        {
+          "date": "2027-12-28",
+          "title": "Boxing Day (Observed)"
+        }
+      ]
+    },
+    "DE": {
+      "name": "Germany (Federal)",
+      "holidays": [
+        {
+          "date": "2026-01-01",
+          "title": "Neujahr"
+        },
+        {
+          "date": "2026-04-03",
+          "title": "Karfreitag"
+        },
+        {
+          "date": "2026-04-06",
+          "title": "Ostermontag"
+        },
+        {
+          "date": "2026-05-01",
+          "title": "Tag der Arbeit"
+        },
+        {
+          "date": "2026-05-14",
+          "title": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2026-05-25",
+          "title": "Pfingstmontag"
+        },
+        {
+          "date": "2026-10-03",
+          "title": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "Erster Weihnachtstag"
+        },
+        {
+          "date": "2026-12-26",
+          "title": "Zweiter Weihnachtstag"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Neujahr"
+        },
+        {
+          "date": "2027-03-26",
+          "title": "Karfreitag"
+        },
+        {
+          "date": "2027-03-29",
+          "title": "Ostermontag"
+        },
+        {
+          "date": "2027-05-01",
+          "title": "Tag der Arbeit"
+        },
+        {
+          "date": "2027-05-06",
+          "title": "Christi Himmelfahrt"
+        },
+        {
+          "date": "2027-05-17",
+          "title": "Pfingstmontag"
+        },
+        {
+          "date": "2027-10-03",
+          "title": "Tag der Deutschen Einheit"
+        },
+        {
+          "date": "2027-12-25",
+          "title": "Erster Weihnachtstag"
+        },
+        {
+          "date": "2027-12-26",
+          "title": "Zweiter Weihnachtstag"
+        }
+      ]
+    },
+    "FR": {
+      "name": "France",
+      "holidays": [
+        {
+          "date": "2026-01-01",
+          "title": "Jour de an"
+        },
+        {
+          "date": "2026-04-06",
+          "title": "Lundi de Paques"
+        },
+        {
+          "date": "2026-05-01",
+          "title": "Fete du Travail"
+        },
+        {
+          "date": "2026-05-08",
+          "title": "Victoire 1945"
+        },
+        {
+          "date": "2026-05-14",
+          "title": "Ascension"
+        },
+        {
+          "date": "2026-05-25",
+          "title": "Lundi de Pentecote"
+        },
+        {
+          "date": "2026-07-14",
+          "title": "Fete Nationale"
+        },
+        {
+          "date": "2026-08-15",
+          "title": "Assomption"
+        },
+        {
+          "date": "2026-11-01",
+          "title": "Toussaint"
+        },
+        {
+          "date": "2026-11-11",
+          "title": "Armistice 1918"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "Noel"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Jour de an"
+        },
+        {
+          "date": "2027-03-29",
+          "title": "Lundi de Paques"
+        },
+        {
+          "date": "2027-05-01",
+          "title": "Fete du Travail"
+        },
+        {
+          "date": "2027-05-06",
+          "title": "Ascension"
+        },
+        {
+          "date": "2027-05-08",
+          "title": "Victoire 1945"
+        },
+        {
+          "date": "2027-05-17",
+          "title": "Lundi de Pentecote"
+        },
+        {
+          "date": "2027-07-14",
+          "title": "Fete Nationale"
+        },
+        {
+          "date": "2027-08-15",
+          "title": "Assomption"
+        },
+        {
+          "date": "2027-11-01",
+          "title": "Toussaint"
+        },
+        {
+          "date": "2027-11-11",
+          "title": "Armistice 1918"
+        },
+        {
+          "date": "2027-12-25",
+          "title": "Noel"
+        }
+      ]
+    },
+    "SG": {
+      "name": "Singapore",
+      "holidays": [
+        {
+          "date": "2026-01-01",
+          "title": "New Year Day"
+        },
+        {
+          "date": "2026-02-17",
+          "title": "Chinese New Year"
+        },
+        {
+          "date": "2026-02-18",
+          "title": "Chinese New Year (Day 2)"
+        },
+        {
+          "date": "2026-03-21",
+          "title": "Hari Raya Puasa"
+        },
+        {
+          "date": "2026-04-03",
+          "title": "Good Friday"
+        },
+        {
+          "date": "2026-05-01",
+          "title": "Labour Day"
+        },
+        {
+          "date": "2026-05-27",
+          "title": "Hari Raya Haji"
+        },
+        {
+          "date": "2026-05-31",
+          "title": "Vesak Day"
+        },
+        {
+          "date": "2026-08-09",
+          "title": "National Day"
+        },
+        {
+          "date": "2026-11-08",
+          "title": "Deepavali"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "Christmas Day"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "New Year Day"
+        },
+        {
+          "date": "2027-02-06",
+          "title": "Chinese New Year"
+        },
+        {
+          "date": "2027-02-08",
+          "title": "Chinese New Year (Observed)"
+        },
+        {
+          "date": "2027-03-10",
+          "title": "Hari Raya Puasa"
+        },
+        {
+          "date": "2027-03-26",
+          "title": "Good Friday"
+        },
+        {
+          "date": "2027-05-01",
+          "title": "Labour Day"
+        },
+        {
+          "date": "2027-05-17",
+          "title": "Hari Raya Haji"
+        },
+        {
+          "date": "2027-05-20",
+          "title": "Vesak Day"
+        },
+        {
+          "date": "2027-08-09",
+          "title": "National Day"
+        },
+        {
+          "date": "2027-10-29",
+          "title": "Deepavali"
+        },
+        {
+          "date": "2027-12-25",
+          "title": "Christmas Day"
+        }
+      ]
+    },
+    "AE": {
+      "name": "United Arab Emirates",
+      "holidays": [
+        {
+          "date": "2026-01-01",
+          "title": "New Year Day"
+        },
+        {
+          "date": "2026-03-20",
+          "title": "Eid Al Fitr"
+        },
+        {
+          "date": "2026-03-21",
+          "title": "Eid Al Fitr Holiday"
+        },
+        {
+          "date": "2026-05-26",
+          "title": "Arafat Day"
+        },
+        {
+          "date": "2026-05-27",
+          "title": "Eid Al Adha"
+        },
+        {
+          "date": "2026-06-17",
+          "title": "Islamic New Year"
+        },
+        {
+          "date": "2026-08-26",
+          "title": "Prophet Muhammad Birthday"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "Commemoration Day"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "UAE National Day"
+        },
+        {
+          "date": "2026-12-03",
+          "title": "UAE National Day Holiday"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "New Year Day"
+        },
+        {
+          "date": "2027-03-09",
+          "title": "Eid Al Fitr"
+        },
+        {
+          "date": "2027-05-16",
+          "title": "Arafat Day"
+        },
+        {
+          "date": "2027-05-17",
+          "title": "Eid Al Adha"
+        },
+        {
+          "date": "2027-06-06",
+          "title": "Islamic New Year"
+        },
+        {
+          "date": "2027-08-15",
+          "title": "Prophet Muhammad Birthday"
+        },
+        {
+          "date": "2027-12-02",
+          "title": "UAE National Day"
+        },
+        {
+          "date": "2027-12-03",
+          "title": "UAE National Day Holiday"
+        }
+      ]
+    },
+    "JP": {
+      "name": "Japan",
+      "holidays": [
+        {
+          "date": "2026-01-01",
+          "title": "New Year Day (Ganjitsu)"
+        },
+        {
+          "date": "2026-01-12",
+          "title": "Coming of Age Day"
+        },
+        {
+          "date": "2026-02-11",
+          "title": "National Foundation Day"
+        },
+        {
+          "date": "2026-02-23",
+          "title": "Emperor Birthday"
+        },
+        {
+          "date": "2026-03-20",
+          "title": "Vernal Equinox Day"
+        },
+        {
+          "date": "2026-04-29",
+          "title": "Showa Day"
+        },
+        {
+          "date": "2026-05-04",
+          "title": "Greenery Day"
+        },
+        {
+          "date": "2026-05-05",
+          "title": "Children Day"
+        },
+        {
+          "date": "2026-07-20",
+          "title": "Marine Day"
+        },
+        {
+          "date": "2026-08-11",
+          "title": "Mountain Day"
+        },
+        {
+          "date": "2026-09-21",
+          "title": "Respect for the Aged Day"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "Autumnal Equinox Day"
+        },
+        {
+          "date": "2026-10-12",
+          "title": "Sports Day"
+        },
+        {
+          "date": "2026-11-03",
+          "title": "Culture Day"
+        },
+        {
+          "date": "2026-11-23",
+          "title": "Labour Thanksgiving Day"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "New Year Day (Ganjitsu)"
+        },
+        {
+          "date": "2027-01-11",
+          "title": "Coming of Age Day"
+        },
+        {
+          "date": "2027-02-11",
+          "title": "National Foundation Day"
+        },
+        {
+          "date": "2027-02-23",
+          "title": "Emperor Birthday"
+        },
+        {
+          "date": "2027-03-21",
+          "title": "Vernal Equinox Day"
+        },
+        {
+          "date": "2027-04-29",
+          "title": "Showa Day"
+        },
+        {
+          "date": "2027-05-03",
+          "title": "Constitution Memorial Day"
+        },
+        {
+          "date": "2027-05-04",
+          "title": "Greenery Day"
+        },
+        {
+          "date": "2027-05-05",
+          "title": "Children Day"
+        },
+        {
+          "date": "2027-07-19",
+          "title": "Marine Day"
+        },
+        {
+          "date": "2027-08-11",
+          "title": "Mountain Day"
+        },
+        {
+          "date": "2027-09-20",
+          "title": "Respect for the Aged Day"
+        },
+        {
+          "date": "2027-09-23",
+          "title": "Autumnal Equinox Day"
+        },
+        {
+          "date": "2027-10-11",
+          "title": "Sports Day"
+        },
+        {
+          "date": "2027-11-03",
+          "title": "Culture Day"
+        },
+        {
+          "date": "2027-11-23",
+          "title": "Labour Thanksgiving Day"
+        }
+      ]
+    },
+    "KR": {
+      "name": "South Korea",
+      "holidays": [
+        {
+          "date": "2026-01-01",
+          "title": "New Year Day"
+        },
+        {
+          "date": "2026-02-17",
+          "title": "Seollal (Lunar New Year)"
+        },
+        {
+          "date": "2026-03-01",
+          "title": "Independence Movement Day"
+        },
+        {
+          "date": "2026-05-05",
+          "title": "Children Day"
+        },
+        {
+          "date": "2026-05-24",
+          "title": "Buddha Birthday"
+        },
+        {
+          "date": "2026-06-06",
+          "title": "Memorial Day"
+        },
+        {
+          "date": "2026-08-15",
+          "title": "Liberation Day"
+        },
+        {
+          "date": "2026-09-25",
+          "title": "Chuseok"
+        },
+        {
+          "date": "2026-10-03",
+          "title": "National Foundation Day"
+        },
+        {
+          "date": "2026-10-09",
+          "title": "Hangeul Day"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "Christmas Day"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "New Year Day"
+        },
+        {
+          "date": "2027-02-07",
+          "title": "Seollal (Lunar New Year)"
+        },
+        {
+          "date": "2027-03-01",
+          "title": "Independence Movement Day"
+        },
+        {
+          "date": "2027-05-05",
+          "title": "Children Day"
+        },
+        {
+          "date": "2027-05-13",
+          "title": "Buddha Birthday"
+        },
+        {
+          "date": "2027-06-06",
+          "title": "Memorial Day"
+        },
+        {
+          "date": "2027-08-15",
+          "title": "Liberation Day"
+        },
+        {
+          "date": "2027-09-15",
+          "title": "Chuseok"
+        },
+        {
+          "date": "2027-10-03",
+          "title": "National Foundation Day"
+        },
+        {
+          "date": "2027-10-09",
+          "title": "Hangeul Day"
+        },
+        {
+          "date": "2027-12-25",
+          "title": "Christmas Day"
+        }
+      ]
+    },
+    "MY": {
+      "name": "Malaysia (Federal)",
+      "holidays": [
+        {
+          "date": "2026-01-01",
+          "title": "New Year Day"
+        },
+        {
+          "date": "2026-02-17",
+          "title": "Chinese New Year"
+        },
+        {
+          "date": "2026-03-21",
+          "title": "Hari Raya Aidilfitri"
+        },
+        {
+          "date": "2026-05-01",
+          "title": "Labour Day"
+        },
+        {
+          "date": "2026-05-27",
+          "title": "Hari Raya Haji"
+        },
+        {
+          "date": "2026-05-31",
+          "title": "Wesak Day"
+        },
+        {
+          "date": "2026-06-01",
+          "title": "Agong Birthday"
+        },
+        {
+          "date": "2026-06-17",
+          "title": "Awal Muharram"
+        },
+        {
+          "date": "2026-08-26",
+          "title": "Maulidur Rasul"
+        },
+        {
+          "date": "2026-08-31",
+          "title": "Merdeka Day"
+        },
+        {
+          "date": "2026-09-16",
+          "title": "Malaysia Day"
+        },
+        {
+          "date": "2026-11-08",
+          "title": "Deepavali"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "Christmas Day"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "New Year Day"
+        },
+        {
+          "date": "2027-02-06",
+          "title": "Chinese New Year"
+        },
+        {
+          "date": "2027-03-10",
+          "title": "Hari Raya Aidilfitri"
+        },
+        {
+          "date": "2027-05-01",
+          "title": "Labour Day"
+        },
+        {
+          "date": "2027-05-17",
+          "title": "Hari Raya Haji"
+        },
+        {
+          "date": "2027-05-20",
+          "title": "Wesak Day"
+        },
+        {
+          "date": "2027-06-07",
+          "title": "Agong Birthday"
+        },
+        {
+          "date": "2027-08-31",
+          "title": "Merdeka Day"
+        },
+        {
+          "date": "2027-09-16",
+          "title": "Malaysia Day"
+        },
+        {
+          "date": "2027-10-29",
+          "title": "Deepavali"
+        },
+        {
+          "date": "2027-12-25",
+          "title": "Christmas Day"
+        }
+      ]
+    }
+  }
+}
