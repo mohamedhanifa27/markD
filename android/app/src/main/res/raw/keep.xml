@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/ic_notification,@drawable/widget_bg,@drawable/widget_bunk_btn_bg,@layout/autobunk_widget,@xml/autobunk_widget_info,@mipmap/ic_launcher" />
